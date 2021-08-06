@@ -6,3 +6,5 @@
 * [2021-08-04](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-04): Regex 얘기, Moore-Penrose Inverse 얘기
 * [2021-08-05](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-05): 멘토 세션 진행 방향 논의
 * [2021-08-06](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-06): 기댓값 vs 평균, CNN과 행렬 곱셈
+
+### 2주차
