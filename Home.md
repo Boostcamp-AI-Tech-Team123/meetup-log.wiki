@@ -8,3 +8,4 @@
 * [2021-08-06](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-06): 기댓값 vs 평균, CNN과 행렬 곱셈
 
 ### 2주차
+* [2021-08-09](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-09): 멘토님과의 코드리뷰, 2주차 강의수준 얘기
