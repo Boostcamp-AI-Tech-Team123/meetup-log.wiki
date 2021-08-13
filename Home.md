@@ -12,3 +12,4 @@
 * [2021-08-10](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-10): 도메인특강 후기, 전반적인 진로 얘기
 * [2021-08-11](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-11): 실습 코드 질문, Dense layer의 개념, cuda out of memory 에러, initializing 관련 질문, mini-batch vs SGD
 * [2021-08-12](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-12): 멘토님과의 원오원 시간 후기
+* [2021-08-13](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-13): 스페셜 피어세션 후기, 팀 회고
