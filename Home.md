@@ -15,3 +15,4 @@
 * [2021-08-13](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-13): 스페셜 피어세션 후기, 팀 회고
 
 ### 3주차
+* [2021-08-17](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-17): 멘토님과 함께하는 인터뷰 섹션
