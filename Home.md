@@ -18,4 +18,4 @@
 * [2021-08-17](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-17): 멘토님과 함께하는 인터뷰 섹션
 * [2021-08-18](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-18): CV/NLP 결정 최종 의견나누기, 파이토치 내장 함수 논의
 * [2021-08-19](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-19): Pytorch 함수 및 문법 질의응답 시간
-* [2021-08-20](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-19): Pytorch 필수과제 의논, 다음주에 있을 P stage 준비
+* [2021-08-20](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-20): Pytorch 필수과제 의논, 다음주에 있을 P stage 준비
