@@ -22,3 +22,4 @@
 
 ### 4주차
 * [2021-08-23](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-23): P Stage 첫째날, 대회 관련 얘기 
+* [2021-08-23](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-24): 멘토링, 대회 관련 얘기 
