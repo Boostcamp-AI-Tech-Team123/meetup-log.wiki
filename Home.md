@@ -29,3 +29,4 @@
 
 ### 5주차
 * [2021-08-30](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-30) : 모델 학습시 궁금한점 토의
+* [2021-08-31](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-31) : 모델 학습시 궁금한점 토의
