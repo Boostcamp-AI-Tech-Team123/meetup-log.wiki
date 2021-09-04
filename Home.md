@@ -31,4 +31,5 @@
 * [2021-08-30](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-30) : 모델 학습시 궁금한점 토의
 * [2021-08-31](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-08-31) : 모델 학습시 궁금한점 토의
 * [2021-09-01](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-09-01) : 현재 실험하고 있는 부분 공유, 추가 실험 필요한 것 토의
-* [2021-09-02](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-09-02)
+* [2021-09-02](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-09-02) : 마지막 실험 제출
+* [2021-09-03](https://github.com/Boostcamp-AI-Tech-Team123/meetup-log/wiki/2021-09-03) : 마지막 원오원, 피어세션
